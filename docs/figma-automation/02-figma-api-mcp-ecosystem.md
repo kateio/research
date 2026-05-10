@@ -1,8 +1,5 @@
 # 02. Экосистема Figma API и MCP-серверов
 
-> Исследовательский документ проекта kopeika
-> Дата: 2026-05-09
-
 ---
 
 ## 1. Figma REST API
@@ -525,27 +522,11 @@ Read-only доступ к Figma файлам через PAT. Оптимизир�
 
 ---
 
-### 3D. Figma First Draft / Make / AI — нативные функции Figma (не MCP)
+### 3D. Figma First Draft / Make / AI — нативные функции (не MCP)
 
-Это встроенные AI-функции внутри Figma, которые НЕ являются MCP-серверами и недоступны через внешние API.
+Встроенные AI-функции Figma (First Draft, Make, Visual Intelligence) **не являются MCP-серверами и недоступны через внешние API**. Работают только внутри Figma UI — нельзя вызвать из CI/CD или внешних AI-агентов.
 
-#### Figma First Draft
-- Генерация UI wireframes/дизайнов из текстового промпта
-- Использует GPT-4 (OpenAI) и Amazon Titan
-- Основана на Figma-built библиотеках компонентов (mobile/desktop design systems)
-- Создаёт редактируемые нативные фреймы из промпта типа "fintech app dashboard with charts"
-- В будущем — поддержка кастомных дизайн-систем компании
-
-#### Figma Make (AI-генерация)
-- Похож на First Draft, но для более конкретных компонентов
-- Генерирует с учётом существующего дизайн-контекста файла
-
-#### Figma AI Tools (Visual Intelligence)
-- Rename layers по контенту
-- Auto-suggestions для spacing и alignment
-- AI-powered search по файлу
-
-**Ключевое ограничение:** Все эти функции работают ТОЛЬКО внутри Figma UI. Нет API для их вызова извне. Нельзя интегрировать с CI/CD или внешними агентами.
+Для программатической AI-автоматизации используйте MCP-серверы (3A–3C выше).
 
 ---
 
